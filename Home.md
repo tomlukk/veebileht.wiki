@@ -4,4 +4,6 @@ Meie veebilehe eesmärk on tutvustada ühel lehel eesti suuremaid suusamägesid,
 
 Meie rühma täpne tööjaotus kajastub [rühmatöö plaanis](https://tinyurl.com/ytddf7vs).
 
+Tekst on osaliselt genereeritud tehisintellekti poolt.
+
 Tiimiliikmed: Walter Võikar, Tom Timo Lukk, Kuldar Lilleõis 
