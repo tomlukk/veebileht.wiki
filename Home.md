@@ -1,5 +1,7 @@
 Teretulemast meie veebilehe wikisse!
 
-Kõik valitud rühmatöö käitumisnormid on jätkuvalt meile olulised ja me ei näe põhjust neid muuta.
+Meie veebilehe eesmärk on tutvustada ühel lehel eesti suuremaid suusamägesid, sealseid võimalusi ja hinnavõrdlust, et kliendil oleks lihtne ja mugav valida, millisele mäele ta minna tahab.
 
-[Rühmatöö plaan](https://tinyurl.com/ytddf7vs)
+Meie rühma täpne tööjaotus kajastub [rühmatöö plaanis](https://tinyurl.com/ytddf7vs).
+
+Tiimiliikmed: Walter Võikar, Tom Timo Lukk, Kuldar Lilleõis 
